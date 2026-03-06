@@ -1,0 +1,145 @@
+.wrap {
+  margin: 0 auto;
+  width: min(920px, 100%);
+  display: grid;
+  gap: 14px;
+}
+
+.header h1 {
+  margin-top: 8px;
+  color: #113724;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.2;
+}
+
+.breadcrumb {
+  color: #4d6b5b;
+  font-size: 14px;
+}
+
+.breadcrumb a {
+  color: #0f5130;
+  font-weight: 600;
+}
+
+.meta {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.meta span {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid #d8e8de;
+  background: #f6fbf8;
+  color: #466455;
+  font-size: 13px;
+}
+
+.cover {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid #deebe4;
+}
+
+.section {
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #deebe4;
+  background: #fff;
+}
+
+.section h2 {
+  color: #133b28;
+  font-size: 20px;
+}
+
+.section p {
+  margin-top: 8px;
+  color: #2b4738;
+  line-height: 1.7;
+}
+
+.section ul {
+  margin-top: 8px;
+  padding-left: 18px;
+  color: #2b4738;
+  line-height: 1.7;
+}
+
+.actions {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 11px;
+  border-radius: 999px;
+  border: 1px solid #d2e5d9;
+  background: #fff;
+  color: #0f5130;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.relatedSection h2 {
+  color: #133b28;
+  font-size: 22px;
+}
+
+.relatedGrid {
+  margin-top: 10px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr;
+}
+
+.relatedCard {
+  border-radius: 12px;
+  border: 1px solid #deebe4;
+  overflow: hidden;
+  background: #fff;
+}
+
+.relatedMedia {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  display: block;
+}
+
+.relatedBody {
+  padding: 10px;
+}
+
+.relatedBody h3 {
+  color: #173a2a;
+  font-size: 17px;
+}
+
+.relatedBody p {
+  margin-top: 6px;
+  color: #4f675b;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.relatedBody span {
+  margin-top: 8px;
+  display: inline-flex;
+  color: #2a7750;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (min-width: 900px) {
+  .relatedGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,143 @@
+.accountWrap {
+  --account-wrap-height: calc(100dvh - var(--public-nav-offset, 78px) - 32px);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  height: var(--account-wrap-height);
+  min-height: var(--account-wrap-height);
+  max-height: var(--account-wrap-height);
+}
+
+.sidebar {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e8edf3;
+  padding: 12px;
+  box-shadow: 0 8px 20px rgba(16, 24, 40, 0.06);
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100dvh;
+  width: min(320px, 84vw);
+  border-radius: 0 16px 16px 0;
+  z-index: 230;
+  overflow-y: auto;
+  transform: translateX(-105%);
+  transition: transform 0.26s ease;
+}
+
+.sidebarOpen {
+  transform: translateX(0);
+}
+
+.sidebarBackdrop {
+  position: fixed;
+  inset: 0;
+  border: none;
+  padding: 0;
+  margin: 0;
+  background: rgba(15, 23, 42, 0.38);
+  z-index: 220;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.sidebarBackdropOpen {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.sidebarHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.sidebarTitle {
+  font-size: 15px;
+  font-weight: 800;
+  color: #14532d;
+}
+
+.sidebarClose {
+  height: 32px;
+  width: 32px;
+  border: 1px solid #d6e6dc;
+  background: #fff;
+  color: #14532d;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.menu {
+  display: grid;
+  gap: 6px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  border-radius: 10px;
+  padding: 0 10px;
+  color: #344054;
+  border: none;
+  background: transparent;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.itemActive {
+  background: #14532d;
+  color: #fff;
+}
+
+.logoutItem {
+  color: #912018;
+  background: #fff5f5;
+}
+
+.logoutItem:hover {
+  background: #ffe6e6;
+}
+
+.content {
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+@media (min-width: 992px) {
+  .sidebarBackdrop {
+    display: none;
+  }
+
+  .accountWrap {
+    --account-wrap-height: calc(100dvh - var(--public-nav-offset, 88px) - 40px);
+    grid-template-columns: 250px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 16px;
+    left: auto;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    z-index: auto;
+    border-radius: 16px;
+    transform: none;
+  }
+
+  .sidebarClose {
+    display: none;
+  }
+}
